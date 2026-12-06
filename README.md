@@ -2,13 +2,17 @@
 
 [https://uzdoom.net](https://uzdoom.net)
 
-## About
+## Welcome to UZDoom!
 
-UZDoom is your ultimate destination for Doom mods, WADs, maps, downloads, source port resources, and the latest Doom community updates.
+UZDoom is a modern, feature-rich source port for the classic game DOOM — a continuation of ZDoom and GZDoom, free and open source.
 
-## What is UZDoom?
+## Features
 
-UZDoom is a Doom source port. The site explains how UZDoom works, its key features, requirements, and how it compares with GZDoom.
+- High-resolution graphics
+- Dynamic lighting
+- 3D floors
+- Extensive modding support
+- Support for modern OpenGL and Vulkan renderers
 
 ## What you'll find on uzdoom.net
 
@@ -22,7 +26,19 @@ UZDoom is a Doom source port. The site explains how UZDoom works, its key featur
   - Frequently Asked Questions About UZDoom
   - Latest UZDoom Updates
 
-## Visit the website
+Visit the site: [https://uzdoom.net](https://uzdoom.net)
 
-- Website: https://uzdoom.net
-- Guides: https://uzdoom.net/category/guide/
+Browse the guides: [https://uzdoom.net/category/guide/](https://uzdoom.net/category/guide/)
+
+## Acknowledgments
+
+Thanks to id Software for creating DOOM, and to the ZDoom and GZDoom projects that UZDoom builds on.
+
+## Legal
+
+UZDoom is licensed under the GNU General Public License version 3 or later (GPLv3+).
+
+## Resources
+
+- Website: [https://uzdoom.net](https://uzdoom.net)
+- Official UZDoom source-port repository: [https://github.com/UZDoom/uzdoom](https://github.com/UZDoom/uzdoom)
