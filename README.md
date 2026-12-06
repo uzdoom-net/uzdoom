@@ -30,6 +30,11 @@ Visit the site: [https://uzdoom.net](https://uzdoom.net)
 
 Browse the guides: [https://uzdoom.net/category/guide/](https://uzdoom.net/category/guide/)
 
+## Download
+
+- [Download UZDoom engine (ZIP)](https://github.com/UZDoom/uzdoom/archive/refs/heads/trunk.zip)
+- [Download this repo (ZIP)](https://github.com/uzdoom-net/uzdoom/archive/refs/heads/main.zip)
+
 ## Acknowledgments
 
 Thanks to id Software for creating DOOM, and to the ZDoom and GZDoom projects that UZDoom builds on.
