@@ -32,8 +32,7 @@ Browse the guides: [https://uzdoom.net/category/guide/](https://uzdoom.net/categ
 
 ## Download
 
-- [Download UZDoom engine (ZIP)](https://github.com/UZDoom/uzdoom/archive/refs/heads/trunk.zip)
-- [Download this repo (ZIP)](https://github.com/uzdoom-net/uzdoom/archive/refs/heads/main.zip)
+- [Download UZDoom (ZIP)](https://github.com/UZDoom/uzdoom/archive/refs/heads/trunk.zip)
 
 ## Acknowledgments
 
